@@ -27,3 +27,10 @@ slave_channels = [('extend.eh_wechat_slave', 'WechatExChannel')]
 ### `gif_as_video`
 
 此项默认为 `False`，改为 `True` 则会将 Telegram 上发出的 gif 文件作为小视频发送到微信端
+
+## 跟随[上游](https://github.com/blueset/ehForwarderBot)更新方法
+
+```
+$ git remote add upstream https://github.com/blueset/ehForwarderBot.git
+$ git fetch upstream
+```

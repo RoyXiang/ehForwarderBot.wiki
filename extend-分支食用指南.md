@@ -30,7 +30,10 @@ slave_channels = [('extend.eh_wechat_slave', 'WechatExChannel')]
 
 ## 跟随[上游](https://github.com/blueset/ehForwarderBot)更新方法
 
+以更新到版本 v1.5.5 为例：
+
 ```
 $ git remote add upstream https://github.com/blueset/ehForwarderBot.git
 $ git fetch upstream
+$ git merge --no-ff v1.5.5
 ```
